@@ -45,8 +45,8 @@
   "ejecucion": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "BTC: el tamaño quedaría en $0.00, demasiado pequeño. No se opera.",
-   "actualizado": "2026-12-14T04:14:18Z"
+   "ultimo_resultado": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "actualizado": "2026-12-14T15:05:53Z"
   },
   "futuros": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "ejecucion",
+   "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "ts": "2026-12-14T15:05:53Z"
+  },
   {
    "agente": "cio",
    "texto": "Brief publicado: Mercado en pánico absoluto bajo presión macroeconómica con sesgo bajista y sin entradas operativas claras",
@@ -800,11 +805,6 @@
    "agente": "cio",
    "texto": "Intento 3/3: no pude escribir el brief (Gemini no respondió: gemini-flash-lite-latest: 503; gemini-3).",
    "ts": "2026-12-10T15:02:54Z"
-  },
-  {
-   "agente": "cio",
-   "texto": "Intento 2/3: no pude escribir el brief (Gemini no respondió: gemini-flash-lite-latest: 503; gemini-3).",
-   "ts": "2026-12-10T14:59:45Z"
   }
  ],
  "briefs": [
