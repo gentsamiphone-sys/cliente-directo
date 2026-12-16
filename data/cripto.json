@@ -51,11 +51,16 @@
   "futuros": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "[DEMO] COMPRA 5 MBT límite 44,100.00 · stop 43,500.00 · objetivo 48,000.00 · riesgo $300 · R:R 6.5",
-   "actualizado": "2026-12-16T06:23:56Z"
+   "ultimo_resultado": "[DEMO] COMPRA 10 MET límite 1,360.00 · stop 1,320.00 · objetivo 1,520.00 · riesgo $40 · R:R 4.0",
+   "actualizado": "2026-12-16T06:23:57Z"
   }
  },
  "actividad": [
+  {
+   "agente": "futuros",
+   "texto": "[DEMO] COMPRA 10 MET límite 1,360.00 · stop 1,320.00 · objetivo 1,520.00 · riesgo $40 · R:R 4.0",
+   "ts": "2026-12-16T06:23:57Z"
+  },
   {
    "agente": "futuros",
    "texto": "[DEMO] COMPRA 5 MBT límite 44,100.00 · stop 43,500.00 · objetivo 48,000.00 · riesgo $300 · R:R 6.5",
@@ -800,11 +805,6 @@
    "agente": "ejecucion",
    "texto": "BTC: el tamaño quedaría en $0.00, demasiado pequeño. No se opera.",
    "ts": "2026-12-12T06:25:27Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
-   "ts": "2026-12-12T06:25:26Z"
   }
  ],
  "briefs": [
@@ -2620,6 +2620,6 @@
  ],
  "futuros_enviados": {
   "BTC": "2026-12-16",
-  "ETH": "2026-12-14"
+  "ETH": "2026-12-16"
  }
 }
