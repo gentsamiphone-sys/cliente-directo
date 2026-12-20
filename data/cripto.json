@@ -45,8 +45,8 @@
   "ejecucion": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "actualizado": "2026-12-20T05:48:35Z"
+   "ultimo_resultado": "BTC: desplazamiento de compra, pero el tamaño spot quedaría en $0.00. No se opera.",
+   "actualizado": "2026-12-20T05:48:36Z"
   },
   "futuros": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "ejecucion",
+   "texto": "BTC: desplazamiento de compra, pero el tamaño spot quedaría en $0.00. No se opera.",
+   "ts": "2026-12-20T05:48:36Z"
+  },
   {
    "agente": "ejecucion",
    "texto": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "MBT: ya se envió una orden hoy.",
    "ts": "2026-12-16T12:03:19Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "BTC: el tamaño quedaría en $0.00, demasiado pequeño. No se opera.",
-   "ts": "2026-12-16T12:03:17Z"
   }
  ],
  "briefs": [
@@ -2577,7 +2577,8 @@
   "BTC-ret-L-45182",
   "ETH-ret-L-1449",
   "ETH-ret-L-1421",
-  "BTC-ret-L-46820"
+  "BTC-ret-L-46820",
+  "BTC-ret-L-46439"
  ],
  "desp_avisados": [
   "ETH-1791730800-2536",
