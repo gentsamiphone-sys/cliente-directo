@@ -45,8 +45,8 @@
   "ejecucion": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "actualizado": "2026-12-19T17:32:38Z"
+   "ultimo_resultado": "No pude leer la billetera del bot (429 Client Error: Too Many Requests for url: https://api.mainnet-beta.solana.com). No se opera el desplazamiento spot.",
+   "actualizado": "2026-12-20T02:36:22Z"
   },
   "futuros": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "ejecucion",
+   "texto": "No pude leer la billetera del bot (429 Client Error: Too Many Requests for url: https://api.mainnet-beta.solana.com). No se opera el desplazamiento spot.",
+   "ts": "2026-12-20T02:36:22Z"
+  },
   {
    "agente": "futuros",
    "texto": "Mercado de futuros CME cerrado (fin de semana). No se envían órdenes.",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "[DEMO] COMPRA 10 MET límite 1,360.00 · stop 1,320.00 · objetivo 1,520.00 · riesgo $40 · R:R 4.0",
    "ts": "2026-12-16T06:23:57Z"
-  },
-  {
-   "agente": "futuros",
-   "texto": "[DEMO] COMPRA 5 MBT límite 44,100.00 · stop 43,500.00 · objetivo 48,000.00 · riesgo $300 · R:R 6.5",
-   "ts": "2026-12-16T06:23:56Z"
   }
  ],
  "briefs": [
@@ -2577,7 +2577,8 @@
   "ETH-ret-S-1351",
   "BTC-ret-L-45182",
   "ETH-ret-L-1449",
-  "ETH-ret-L-1421"
+  "ETH-ret-L-1421",
+  "BTC-ret-L-46820"
  ],
  "desp_avisados": [
   "ETH-1791730800-2536",
