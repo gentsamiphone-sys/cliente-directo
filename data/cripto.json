@@ -51,11 +51,16 @@
   "futuros": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "Mercado de futuros CME cerrado (fin de semana). No se envían órdenes.",
-   "actualizado": "2026-12-19T17:32:40Z"
+   "ultimo_resultado": "ETH: setup de desplazamiento COMPRA en 1,538 (stop 1,521, objetivo 1,588). Mercado CME cerrado: se envía cuando abra.",
+   "actualizado": "2026-12-20T05:48:37Z"
   }
  },
  "actividad": [
+  {
+   "agente": "futuros",
+   "texto": "ETH: setup de desplazamiento COMPRA en 1,538 (stop 1,521, objetivo 1,588). Mercado CME cerrado: se envía cuando abra.",
+   "ts": "2026-12-20T05:48:37Z"
+  },
   {
    "agente": "ejecucion",
    "texto": "BTC: desplazamiento de compra, pero el tamaño spot quedaría en $0.00. No se opera.",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "MET: ya se envió una orden hoy.",
    "ts": "2026-12-16T12:03:20Z"
-  },
-  {
-   "agente": "futuros",
-   "texto": "MBT: ya se envió una orden hoy.",
-   "ts": "2026-12-16T12:03:19Z"
   }
  ],
  "briefs": [
@@ -2617,7 +2617,8 @@
   "BTC-ret-S-57676",
   "BTC-ret-S-59863",
   "BTC-ret-S-59846",
-  "ETH-ret-S-1667"
+  "ETH-ret-S-1667",
+  "ETH-ret-L-1537"
  ],
  "futuros_enviados": {
   "BTC": "2026-12-17",
