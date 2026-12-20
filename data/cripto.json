@@ -45,8 +45,8 @@
   "ejecucion": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "No pude leer la billetera del bot (429 Client Error: Too Many Requests for url: https://api.mainnet-beta.solana.com). No se opera el desplazamiento spot.",
-   "actualizado": "2026-12-20T02:36:22Z"
+   "ultimo_resultado": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "actualizado": "2026-12-20T05:48:33Z"
   },
   "futuros": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "ejecucion",
+   "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "ts": "2026-12-20T05:48:33Z"
+  },
   {
    "agente": "cio",
    "texto": "Brief publicado: Mercado en miedo extremo con liquidez global restrictiva y salida de stablecoins a la espera de confluencias institucionales",
@@ -800,11 +805,6 @@
    "agente": "ejecucion",
    "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
    "ts": "2026-12-16T12:03:15Z"
-  },
-  {
-   "agente": "cio",
-   "texto": "Brief publicado: Soportes extremos y miedo institucional: Estrategia de compra en BTC y ETH",
-   "ts": "2026-12-16T12:03:13Z"
   }
  ],
  "briefs": [
