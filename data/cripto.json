@@ -51,11 +51,16 @@
   "futuros": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "Mercado de futuros CME cerrado (fin de semana). No se envían órdenes.",
-   "actualizado": "2026-12-20T17:40:06Z"
+   "ultimo_resultado": "BTC: setup de desplazamiento VENTA en 46,802 (stop 47,270, objetivo 45,985). Mercado CME cerrado: se envía cuando abra.",
+   "actualizado": "2026-12-20T18:57:37Z"
   }
  },
  "actividad": [
+  {
+   "agente": "futuros",
+   "texto": "BTC: setup de desplazamiento VENTA en 46,802 (stop 47,270, objetivo 45,985). Mercado CME cerrado: se envía cuando abra.",
+   "ts": "2026-12-20T18:57:37Z"
+  },
   {
    "agente": "futuros",
    "texto": "Mercado de futuros CME cerrado (fin de semana). No se envían órdenes.",
@@ -800,11 +805,6 @@
    "agente": "macro",
    "texto": "Revisando dólar, tasas y Nasdaq…",
    "ts": "2026-12-17T06:45:59Z"
-  },
-  {
-   "agente": "liquidez",
-   "texto": "BTC 45149.45 (7d -10.45%) · ETH 1406.3 (7d -6.84%)",
-   "ts": "2026-12-17T06:45:58Z"
   }
  ],
  "briefs": [
@@ -2580,7 +2580,6 @@
   "BTC-ret-L-46140"
  ],
  "desp_avisados": [
-  "ETH-1791730800-2536",
   "ETH-1791730800-2552",
   "ETH-ret-L-2517",
   "BTC-ret-S-81854",
@@ -2619,7 +2618,8 @@
   "ETH-ret-S-1667",
   "ETH-ret-L-1537",
   "BTC-ret-S-46839",
-  "ETH-ret-S-1554"
+  "ETH-ret-S-1554",
+  "BTC-ret-S-46836"
  ],
  "futuros_enviados": {
   "BTC": "2026-12-17",
