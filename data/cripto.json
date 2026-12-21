@@ -1,10 +1,10 @@
 {
  "agentes": {
   "cio": {
-   "estado": "trabajando",
-   "tarea": "Escribiendo el brief cripto…",
-   "actualizado": "2026-12-21T06:38:12Z",
-   "ultimo_resultado": "Brief publicado: Compresión de rango y flujos defensivos limitan la expansión en criptomonedas"
+   "estado": "descansando",
+   "tarea": "",
+   "actualizado": "2026-12-21T06:38:18Z",
+   "ultimo_resultado": "Brief publicado: Apetito por riesgo en renta variable y zona de capitulación en cripto bajo sesgo alcista pero sin entradas válidas por falta de confluencias."
   },
   "liquidez": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "cio",
+   "texto": "Brief publicado: Apetito por riesgo en renta variable y zona de capitulación en cripto bajo sesgo alcista pero sin entradas válidas por falta de confluencias.",
+   "ts": "2026-12-21T06:38:18Z"
+  },
   {
    "agente": "cio",
    "texto": "Escribiendo el brief cripto…",
@@ -800,14 +805,47 @@
    "agente": "liquidez",
    "texto": "Marcando niveles de BTC y ETH: semana, mes, EMA200 diaria…",
    "ts": "2026-12-17T18:14:40Z"
-  },
-  {
-   "agente": "cio",
-   "texto": "Abriendo la mesa cripto · Mañana (apertura de EE. UU.).",
-   "ts": "2026-12-17T18:14:39Z"
   }
  ],
  "briefs": [
+  {
+   "turno": "Noche (Asia)",
+   "ts": "2026-12-21T06:38:18Z",
+   "texto": "1. **Sesgo**\n- BTC: Alcista — Extremo miedo en el mercado y soporte clave respetado con rebote técnico cercano a mínimos semanales.\n- ETH: Alcista — Manteniendo estructura superior al soporte mensual con fuerte compresión de volatilidad a la espera de flujos institucionales.\n\n2. **Liquidez global**\n- DXY en 106.32 (+0.03% 1d) ejerce presión moderada; US10Y en 4.98% (+0.16% 1d) mantiene altas las tasas de descuento; sin embargo, el Nasdaq en 28,259.75 (+3.25% 1d) y la caída del VIX a 17.39 (-14.67% 1d) muestran apetito por riesgo en renta variable que actúa como viento de cola parcial para cripto.\n\n3. **Flujos**\n- Stablecoins totales en 264.2B mm con contracción de -2.02B mm en 7 días y -3.29B mm en 30 días, reflejando salida neta de capital fresco. Dominancia de BTC en 54.08% y ETH en 10.88%, marcando refugio de liquidez en Bitcoin frente a las altcoins.\n\n4. **Apalancamiento y sentimiento**\n- Funding rates neutrales en BTC (0.004% 8h) y ETH (0.0006% 8h) tras el desapalancamiento reciente. Fear & Greed en 14 (Extreme Fear), mejorando desde el nivel de 5 de la semana pasada, situándonos en zona de capitulación ideal para acumulación contraria.\n\n5. **Mapa de liquidez**\n- BTC: Máx semana 47986.39, mín semana 42477.93; máx mes 64478.36, mín mes 40863.93; EMA200 diaria en 68828.04. Imán probable: 47420.43 (máximo de ayer).\n- ETH: Máx semana 1588.08, mín semana 1303.34; máx mes 1842.19, mín mes 1245.52; EMA200 diaria en 2062.75. Imán probable: 1588.08 (máximo de ayer).\n\n6. **Plan**\n- BTC:\n   - Dirección: COMPRA\n   - Zona de entrada: 45678.36\n   - Stop: 42400.00\n   - TP1 / TP2: 47420.43 / 47986.39\n   - R:R al TP2: 2.25\n   - Confluencias: 3/5\n   - Sesgo neutral NO impide operar: SIN ENTRADA (Confluencias 3/5 menor al mínimo requerido de 4/5).\n- ETH:\n   - Dirección: COMPRA\n   - Zona de entrada: 1513.81\n   - Stop: 1290.00\n   - TP1 / TP2: 1588.08 / 1842.19\n   - R:R al TP2: 2.80\n   - Confluencias: 3/5\n   - Sesgo neutral NO impide operar: SIN ENTRADA (Confluencias 3/5 menor al mínimo requerido de 4/5).\n\n7. **Historia**\n- Qué hizo BTC en esta fecha en los últimos años: En 2024 subió 1.58% esta semana; en 2023 varió -0.09%; en 2022 cayó -0.38%. Sesgo histórico: alcista (4 de 8 años subió esta semana; 5 de 8 subió los 20 días siguientes; análogos 2022, 2018, 2025). Es confluencia, nunca gatillo.\n\n8. **Riesgo**\n- Régimen de volatilidad alta para BTC y ETH. Regla de tamaño: arriesgar como máximo 1% del capital por idea; en volatilidad alta, la mitad (0.5%).\n\nAnálisis educativo de agentes de IA. No es consejo financiero.",
+   "titular": "Apetito por riesgo en renta variable y zona de capitulación en cripto bajo sesgo alcista pero sin entradas válidas por falta de confluencias.",
+   "sesgo": {
+    "btc": "alcista",
+    "eth": "alcista"
+   },
+   "entradas": [
+    {
+     "activo": "BTC",
+     "direccion": "SIN ENTRADA",
+     "zona": "45678.36",
+     "stop": "42400.00",
+     "tp1": "47420.43",
+     "tp2": "47986.39",
+     "rr": "2.25",
+     "confluencias": "3/5"
+    },
+    {
+     "activo": "ETH",
+     "direccion": "SIN ENTRADA",
+     "zona": "1513.81",
+     "stop": "1290.00",
+     "tp1": "1588.08",
+     "tp2": "1842.19",
+     "rr": "2.80",
+     "confluencias": "3/5"
+    }
+   ],
+   "precios": {
+    "btc": 45926.4,
+    "eth": 1522.27
+   },
+   "fear_greed": 14,
+   "dominancia_btc": 54.08
+  },
   {
    "turno": "Mañana (apertura de EE. UU.)",
    "ts": "2026-12-20T17:40:00Z",
@@ -2289,44 +2327,6 @@
    },
    "fear_greed": 19,
    "dominancia_btc": 58.44
-  },
-  {
-   "turno": "Mañana (apertura de EE. UU.)",
-   "ts": "2026-11-29T21:14:10Z",
-   "texto": "1. **Sesgo**\n- **BTC**: Bajista — Cotiza muy por debajo de la EMA200 diaria (73703.06) con contracción sostenida en la liquidez de stablecoins.\n- **ETH**: Bajista — Fuerte subrendimiento frente a BTC (dominancia comprimida al 9.85%) y cotizando bajo la EMA50 diaria (2029.82).\n\n2. **Liquidez global**\nFrenan a cripto. El DXY sube a 104.01 (+0.33% en 1d) y el rendimiento del US10Y presiona en 4.94% (+1.82% en 1d), encareciendo el crédito institucional. Aunque el Nasdaq rebotó a 26765.0 (+2.55%) y el VIX se relajó a 23.81 (-11.16%), la tensión en tasas y dólar limita la entrada de liquidez fresca.\n\n3. **Flujos**\n- **Stablecoins**: Sale dinero. La oferta total se sitúa en 266.4 MM, drenando -1.74 MM en 7 días y -15.37 MM en 30 días.\n- **Dominancia**: Refugio en BTC. Su dominancia se consolida en 58.68% mientras ETH cae al 9.85% y la capitalización total retrocede -2.94% en 24h. No hay rotación hacia altcoins.\n\n4. **Apalancamiento y sentimiento**\n- **Sentimiento**: Fear & Greed en 11 (\"Extreme Fear\", idéntico a hace 7 días). Refleja capitulación del retail; tácticamente ofrece potencial de giro contrario institucional.\n- **Apalancamiento**: Funding en 8h levemente positivo (BTC 0.0067%, ETH 0.0072%). No hay acumulación de cortos atrapados pagando descuento; el apalancamiento se mantiene neutralizado.\n\n5. **Mapa de liquidez**\n- **BTC**: Mínimo semanal en 57241.84, máximo semanal en 64478.36; mínimo mensual en 55149.57, máximo mensual en 81079.79; EMA200 diaria en 73703.06. Imán más probable: barrido de liquidez vendedora en el mínimo semanal de 57241.84.\n- **ETH**: Mínimo semanal en 1604.29, máximo semanal en 1842.19; mínimo mensual en 1538.60, máximo mensual en 2446.05; EMA200 diaria en 2199.07. Imán más probable: absorción sobre el soporte semanal de 1604.29.\n\n6. **Plan**\n- **BTC**:\n  - Dirección: SIN ENTRADA\n  - Zona de entrada: N/A\n  - Stop: N/A\n  - TP1 / TP2: N/A\n  - R:R al TP2: N/A\n  - Confluencias: 2/5 (Sentimiento en miedo extremo a favor y soporte técnico mensual; macro frena, drenaje de stablecoins y estacionalidad neutral). Menor a 4/5 exige paciencia institucional.\n\n- **ETH**:\n  - Dirección: SIN ENTRADA\n  - Zona de entrada: N/A\n  - Stop: N/A\n  - TP1 / TP2: N/A\n  - R:R al TP2: N/A\n  - Confluencias: 2/5 (Capitulación contraria y cercanía a soporte mensual; macro desfavorable, salida neta de capital y ratio ETH/BTC en mínimos).\n\n7. **Historia**\nBTC en esta semana ha cerrado en verde en 5 de 8 años (promedio +0.76%), y 4 de 8 en los 20 días posteriores (+1.41%). En domingo, registra 53% de sesiones alcistas (promedio +0.277%). Años análogos: 2025 (+2.87%), 2022 (+4.26%) y 2018 (-8.53%). \nSesgo histórico: neutral.\n\n8. **Riesgo**\n- **Régimen de volatilidad**: Volatilidad alta en BTC (ATR diario de 2952.80, 4.93%) y ETH (ATR diario de 97.03, 5.87%).\n- **Regla de tamaño**: Al estar bajo régimen de volatilidad alta, el riesgo máximo se reduce a la mitad: 0.5% del capital total por idea operativa. No perseguir precios.\n\nAnálisis educativo de agentes de IA. No es consejo financiero.",
-   "titular": "Mercado cripto bajo presión bajista, drenaje de stablecoins y cautela institucional",
-   "sesgo": {
-    "btc": "bajista",
-    "eth": "bajista"
-   },
-   "entradas": [
-    {
-     "activo": "BTC",
-     "direccion": "SIN ENTRADA",
-     "zona": "N/A",
-     "stop": "N/A",
-     "tp1": "N/A",
-     "tp2": "N/A",
-     "rr": "N/A",
-     "confluencias": "2/5"
-    },
-    {
-     "activo": "ETH",
-     "direccion": "SIN ENTRADA",
-     "zona": "N/A",
-     "stop": "N/A",
-     "tp1": "N/A",
-     "tp2": "N/A",
-     "rr": "N/A",
-     "confluencias": "2/5"
-    }
-   ],
-   "precios": {
-    "btc": 59918.87,
-    "eth": 1653.61
-   },
-   "fear_greed": 11,
-   "dominancia_btc": 58.68
   }
  ],
  "posiciones": [
