@@ -45,8 +45,8 @@
   "ejecucion": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "actualizado": "2026-12-24T06:57:18Z"
+   "ultimo_resultado": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "actualizado": "2026-12-24T19:28:56Z"
   },
   "futuros": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "ejecucion",
+   "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
+   "ts": "2026-12-24T19:28:56Z"
+  },
   {
    "agente": "cio",
    "texto": "Brief publicado: Mercado en cautela con drenaje de stablecoins y freno macroestructural por tasas elevadas",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "BTC: setup de desplazamiento VENTA en 46,807 (stop 47,260, objetivo 45,915). Mercado CME cerrado: se envía cuando abra.",
    "ts": "2026-12-20T17:40:04Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "ts": "2026-12-20T17:40:02Z"
   }
  ],
  "briefs": [
