@@ -51,11 +51,16 @@
   "futuros": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "[DEMO] COMPRA 5 MBT límite 46,500.00 · stop 45,800.00 · objetivo 52,500.00 · riesgo $350 · R:R 8.6",
-   "actualizado": "2026-12-25T07:13:06Z"
+   "ultimo_resultado": "[DEMO] COMPRA 10 MET límite 1,490.00 · stop 1,450.00 · objetivo 1,700.00 · riesgo $40 · R:R 5.2",
+   "actualizado": "2026-12-25T07:13:07Z"
   }
  },
  "actividad": [
+  {
+   "agente": "futuros",
+   "texto": "[DEMO] COMPRA 10 MET límite 1,490.00 · stop 1,450.00 · objetivo 1,700.00 · riesgo $40 · R:R 5.2",
+   "ts": "2026-12-25T07:13:07Z"
+  },
   {
    "agente": "futuros",
    "texto": "[DEMO] COMPRA 5 MBT límite 46,500.00 · stop 45,800.00 · objetivo 52,500.00 · riesgo $350 · R:R 8.6",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "BTC: vela de desplazamiento VENTA pero el sesgo es alcista. No se opera.",
    "ts": "2026-12-21T07:27:05Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "ts": "2026-12-21T06:38:21Z"
   }
  ],
  "briefs": [
@@ -2623,6 +2623,6 @@
  ],
  "futuros_enviados": {
   "BTC": "2026-12-25",
-  "ETH": "2026-12-17"
+  "ETH": "2026-12-25"
  }
 }
