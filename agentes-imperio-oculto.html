@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Oficina de Imperio Oculto</title>
+<meta name="claude:search" content="Oficina virtual con agentes de IA que planifican una serie de Shorts de historia y misterio, investigan, escriben y verifican cada episodio para que la persona lo apruebe.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4efe4;--card:#fff;--tx:#201b14;--mu:#6d6457;--ac:#8a5a12;--ln:#d8cdb8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14120f;--card:#1f1c17;--tx:#eee6d6;--mu:#a89d8a;--ac:#e0a84a;--ln:#3b352c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14120f;--card:#1f1c17;--tx:#eee6d6;--mu:#a89d8a;--ac:#e0a84a;--ln:#3b352c;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:1rem}
+h1{color:var(--ac);font-size:1.4rem;margin:.2rem 0}
+input,button{font:inherit;border-radius:8px;border:1px solid var(--ln);padding:.55rem .8rem;background:var(--card);color:var(--tx)}
+input{width:100%;box-sizing:border-box}button{cursor:pointer;margin:.5rem .5rem 0 0}
+#go{background:var(--ac);color:var(--bg)}
+#v3d{margin-top:1rem}#v3d canvas{display:block;border-radius:10px;max-width:100%}
+#office{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem;margin-top:1rem}
+.desk,section{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:.7rem}
+.desk{text-align:center}.desk b{display:block}.desk svg{width:100%;max-width:9rem;height:auto}
+.desk.on{border:2px solid var(--ac)}
+.scr{fill:#555}.desk.on .scr{fill:#6fd3ff}
+.desk.on .h1{animation:w .3s infinite alternate}.desk.on .h2{animation:w .3s .15s infinite alternate}
+.desk.on .head{animation:w 1.2s infinite alternate}
+@keyframes w{to{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.desk *{animation:none!important}}
+small{color:var(--mu)}section{margin-top:1rem}
+pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}
+</style></head><body><main>
+<h1>Oficina de Imperio Oculto</h1>
+<input id="serie" value="Templos y ciudades que no deberían existir" aria-label="Tema de la serie">
+<button id="go">Producir serie de 5 Shorts</button><button id="stop" hidden>Detener</button>
+<div id="v3d"></div><small>Arrastra para girar la oficina.</small><div id="office"></div><p id="msg" role="status"></p><section><b>Material para el Editor (opcional)</b><br><small>Tu voz grabada</small><input id="voz" type="file" accept="audio/*"><small>Imágenes verticales</small><input id="imgs" type="file" accept="image/*" multiple></section>
+<div id="eps"></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const AG=[["🧑‍💼","Director"],["🔎","Investigador"],["✍️","Guionista"],["✅","Verificador"],["🎬","Productor"],["🎞️","Editor"]];
+const $=id=>document.getElementById(id),KEY="oficina-serie";let eps=[],ctl,busy=false;
+function el(t,x,p){const e=document.createElement(t);e.textContent=x;p.append(e);return e}
+AG.forEach(([i,n])=>{const d=el("div","",$("office"));d.className="desk";d.id="d-"+n;el("b",n,d);el("small","Libre",d)});
+(function office3d(){
+ const box=$("v3d");
+ try{
+  const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));box.append(R.domElement);
+  const S=new THREE.Scene();S.background=new THREE.Color(0x2a2620);
+  const C=new THREE.PerspectiveCamera(45,1.5,.1,100);
+  S.add(new THREE.HemisphereLight(0xfff4dd,0x403830,.9));const L=new THREE.DirectionalLight(0xffffff,.6);L.position.set(4,8,5);S.add(L);
+  const M=c=>new THREE.MeshLambertMaterial({color:c});
+  const add=(g,c,x,y,z,par)=>{const m=new THREE.Mesh(g,M(c));m.position.set(x,y,z);(par||S).add(m);return m};
+  const B=(w,h,d)=>new THREE.BoxGeometry(w,h,d),O=r=>new THREE.SphereGeometry(r,20,16);
+  add(B(12,.2,9),0x9a7b52,0,-.1,0);add(B(12,3.4,.2),0xd9cdb4,0,1.7,-4.5);add(B(.2,3.4,9),0xc7b99c,-6,1.7,0);
+  add(B(3,1.4,.1),0x87c5e8,0,2.1,-4.35);
+  [[-5.3,-3.8],[5.3,-3.8]].forEach(([x,z])=>{add(B(.5,.5,.5),0x8a4b2a,x,.25,z);add(O(.55),0x3f7d46,x,1,z)});
+  const LOOK=[[0xf1c27d,0x3b2a1a,0x2f4b7c],[0xc68642,0x141414,0x2e7d5b],[0xffdbac,0xa0522d,0x8e3b76],[0x8d5524,0x101010,0xb0482f],[0xe0ac69,0x5a3b22,0xb8860b],[0xf1c27d,0x6b6b6b,0x1f6f8b]];
+  const POS=[[0,-2.3],[-3.4,-.6],[3.4,-.6],[-3.4,2],[0,2],[3.4,2]];
+  const team=AG.map(([i,n],k)=>{
+   const [skin,hair,shirt]=LOOK[k],g=new THREE.Group();g.position.set(POS[k][0],0,POS[k][1]);S.add(g);
+   add(B(.8,.1,.7),0x333333,0,.55,-.55,g);add(B(.8,.9,.1),0x333333,0,1.05,-.9,g);add(B(.12,.55,.12),0x222222,0,.27,-.55,g);
+   add(new THREE.CylinderGeometry(.26,.34,.8,16),shirt,0,1,-.55,g);
+   const head=new THREE.Group();head.position.set(0,1.67,-.55);g.add(head);
+   add(O(.27),skin,0,0,0,head);add(O(.28),hair,0,.09,-.06,head);
+   add(O(.035),0x111111,-.09,0,.255,head);add(O(.035),0x111111,.09,0,.255,head);
+   add(B(1.8,.1,.9),0x7a4a22,0,.95,.2,g);[-.8,.8].forEach(x=>add(B(.1,.95,.8),0x5c3718,x,.47,.2,g));
+   const hands=[-.3,.3].map(x=>{const arm=add(B(.13,.13,.55),shirt,x,1.13,-.3,g);return add(O(.09),skin,0,0,.32,arm).parent});
+   add(B(.62,.38,.06),0x111111,.45,1.35,.4,g);add(B(.06,.2,.06),0x111111,.45,1.08,.4,g);
+   const scr=add(B(.54,.3,.02),0x444444,.45,1.35,.36,g);
+   const tag=document.createElement("canvas");tag.width=256;tag.height=64;const x=tag.getContext("2d");
+   x.fillStyle="#1f1c17";x.fillRect(0,0,256,64);x.fillStyle="#e0a84a";x.font="bold 32px system-ui";x.textAlign="center";x.fillText(n,128,43);
+   const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(tag)}));sp.scale.set(1.3,.32,1);sp.position.set(0,2.35,-.55);g.add(sp);
+   return{n,head,hands,scr,k}});
+  let ang=0,px=null;const cv=R.domElement;cv.style.touchAction="pan-y";cv.style.cursor="grab";
+  cv.onpointerdown=e=>{px=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointerup=cv.onpointercancel=()=>px=null;
+  cv.onpointermove=e=>{if(px===null)return;ang=Math.max(-.7,Math.min(.9,ang-(e.clientX-px)*.008));px=e.clientX};
+  const size=()=>{const w=box.clientWidth;R.setSize(w,w/1.4)};size();addEventListener("resize",size);C.aspect=1.4;C.updateProjectionMatrix();
+  R.setAnimationLoop(t=>{
+   C.position.set(Math.sin(ang)*11,6,Math.cos(ang)*11);C.lookAt(0,.6,-.5);
+   team.forEach(a=>{const on=$("d-"+a.n).classList.contains("on");
+    a.hands.forEach((h,j)=>h.position.y=1.13+(on?Math.abs(Math.sin(t/90+j*1.6))*.09:0));
+    a.head.rotation.y=on?Math.sin(t/600)*.15:Math.sin(t/1800+a.k)*.45;
+    a.scr.material.color.setHex(on?0x6fd3ff:0x444444)});
+   R.render(S,C)});
+ }catch(e){box.textContent="Tu dispositivo no pudo cargar la vista 3D. Los agentes siguen funcionando."}
+})();
+function desk(n,on,t){const d=$("d-"+n);d.classList.toggle("on",on);d.querySelector("small").textContent=t}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({serie:$("serie").value,eps}))}catch(e){}}
+function draw(){$("eps").textContent="";eps.forEach((e,i)=>{const s=el("section","",$("eps"));el("b",(i+1)+". "+e.titulo,s);el("br","",s);el("small",e.estado,s);
+ if(!e.paquete)return;const d=el("details","",s);el("summary","Ver guion y producción",d);el("pre",e.paquete,d);
+ const a=el("button",e.estado==="Aprobado"?"Quitar aprobación":"Aprobar",s);a.onclick=()=>{e.estado=e.estado==="Aprobado"?"Por aprobar":"Aprobado";save();draw();if(e.estado==="Aprobado")editar(e,i)};
+ if(e.estado==="Aprobado"){const v=el("button","Crear video",s);v.onclick=()=>editar(e,i)}
+ const box=el("div","",s);box.id="v-"+i;
+ const c=el("button","Copiar",s);c.onclick=()=>navigator.clipboard.writeText(e.paquete).then(()=>c.textContent="Copiado",()=>c.textContent="Selecciona y copia el texto")})}
+try{const g=JSON.parse(localStorage.getItem(KEY));if(g){$("serie").value=g.serie;eps=g.eps;draw()}}catch(e){}
+let editing=false;
+async function editar(e,i){
+ if(editing){$("msg").textContent="El Editor está ocupado. Espera y pulsa Crear video.";return}
+ const box=$("v-"+i);if(!window.MediaRecorder){box.textContent="Este navegador no puede crear video. Prueba en Chrome en computadora.";return}
+ editing=true;desk("Editor",true,"Montando video…");box.textContent="Montando el video. Deja esta pantalla abierta.";
+ let ac,timer;
+ try{
+  const cv=document.createElement("canvas");cv.width=720;cv.height=1280;cv.style.cssText="width:100%;max-width:14rem;display:block";box.append(cv);const x=cv.getContext("2d");
+  const text=e.paquete.split("\n\nPRODUCCIÓN")[0].replace(/^GUION\n/,"").replace(/\[[^\]]*\]|\([^)]*\)|[*#_]/g,"");
+  const words=text.split(/\s+/).filter(Boolean),chunks=[];for(let k=0;k<words.length;k+=6)chunks.push(words.slice(k,k+6));
+  const imgs=await Promise.all([...$("imgs").files].map(f=>createImageBitmap(f)));
+  const stream=cv.captureStream(30);let dur=words.length/2.5,src;
+  const f=$("voz").files[0];
+  if(f){ac=new AudioContext();await ac.resume();const buf=await ac.decodeAudioData(await f.arrayBuffer());const out=ac.createMediaStreamDestination();src=ac.createBufferSource();src.buffer=buf;src.connect(out);stream.addTrack(out.stream.getAudioTracks()[0]);dur=buf.duration}
+  const type=["video/mp4","video/webm"].find(t=>MediaRecorder.isTypeSupported(t));
+  const rec=new MediaRecorder(stream,type?{mimeType:type}:{}),parts=[];rec.ondataavailable=ev=>parts.push(ev.data);
+  const done=new Promise(r=>rec.onstop=r);
+  const frame=t=>{const p=Math.min(t/dur,.999),g=x.createLinearGradient(0,0,0,1280);g.addColorStop(0,"#3a2a12");g.addColorStop(1,"#08070a");x.fillStyle=g;x.fillRect(0,0,720,1280);
+   if(imgs.length){const n=p*imgs.length,im=imgs[Math.floor(n)],z=Math.max(720/im.width,1280/im.height)*(1+.1*(n%1)),w=im.width*z,h=im.height*z;x.drawImage(im,(720-w)/2,(1280-h)/2,w,h)}
+   const c=chunks[Math.floor(p*chunks.length)]||[];x.font="bold 58px system-ui";x.textAlign="center";x.lineWidth=10;x.strokeStyle="#000";x.fillStyle="#fff";
+   const lines=[""];c.forEach(w=>{const l=lines[lines.length-1],n=(l+" "+w).trim();if(l&&x.measureText(n).width>640)lines.push(w);else lines[lines.length-1]=n});
+   lines.forEach((l,k)=>{x.strokeText(l,360,820+k*76);x.fillText(l,360,820+k*76)})};
+  frame(0);rec.start();if(src)src.start();const t0=performance.now();
+  await new Promise(r=>timer=setInterval(()=>{const t=(performance.now()-t0)/1000;frame(t);if(t>=dur)r()},33));
+  clearInterval(timer);rec.stop();await done;
+  const blob=new Blob(parts,{type:rec.mimeType}),ext=rec.mimeType.includes("mp4")?"mp4":"webm";
+  box.textContent="";const v=el("video","",box);v.controls=true;v.src=URL.createObjectURL(blob);v.style.cssText="width:100%;max-width:14rem;display:block";
+  const dl=window.claude&&await window.claude.use("downloads");
+  if(dl){const b=el("button","Descargar video",box);b.onclick=()=>dl.save({filename:"short-"+(i+1)+"."+ext,data:blob}).catch(()=>$("msg").textContent="No se pudo guardar el video.")}
+ }catch(err){box.textContent="El Editor no pudo crear el video. Prueba otro archivo u otro navegador."}
+ clearInterval(timer);if(ac)ac.close();editing=false;desk("Editor",false,"Libre");
+}
+$("stop").onclick=()=>ctl&&ctl.abort();
+$("go").onclick=async()=>{
+ if(busy)return;busy=true;$("go").disabled=true;
+ const sample=window.claude&&await window.claude.use("sample");
+ if(!sample){$("msg").textContent="Los agentes no están disponibles en esta vista. Abre la página en claude.ai.";busy=false;$("go").disabled=false;return}
+ ctl=new AbortController();$("stop").hidden=false;$("msg").textContent="El equipo está trabajando. Deja la página abierta.";
+ const ask=async(n,p,web)=>{desk(n,true,"Trabajando…");const r=await sample("Eres el "+n+" del canal de YouTube en español Imperio Oculto (historia y civilizaciones perdidas). "+p,{signal:ctl.signal,cache:false,webSearch:!!web});desk(n,false,"Entregado");return r.text};
+ try{
+  if(!eps.length||eps.every(e=>e.paquete)){
+   const t=await ask("Director","Planifica una serie de 5 Shorts sobre: "+$("serie").value+". Responde solo 5 líneas, un título corto por línea, sin números ni nada más.");
+   eps=t.split("\n").map(x=>x.replace(/^[\s\d.\-*)]+/,"").trim()).filter(Boolean).slice(0,5).map(titulo=>({titulo,estado:"En espera"}));save();draw()}
+  for(const e of eps){if(e.paquete)continue;e.estado="En producción";draw();
+   const inv=await ask("Investigador","Da 5 hechos verificables con fecha o cifra sobre «"+e.titulo+"», marcando lo que sea teoría.",true);
+   const gui=await ask("Guionista","Escribe un Short narrado de 30-40 segundos sobre «"+e.titulo+"»: gancho en la primera frase y pregunta final. Usa solo estos hechos:\n"+inv);
+   const ver=await ask("Verificador","Corrige cualquier exageración o dato sin respaldo y devuelve solo el guion final.\nHechos:\n"+inv+"\nGuion:\n"+gui);
+   const pro=await ask("Productor","Para este Short entrega: 5 prompts de imagen verticales 9:16 en orden, texto en pantalla, título, descripción y hashtags.\n"+ver);
+   e.paquete="GUION\n"+ver+"\n\nPRODUCCIÓN\n"+pro;e.estado="Por aprobar";save();draw()}
+  $("msg").textContent="Serie lista. Revisa y aprueba cada Short.";
+ }catch(x){$("msg").textContent=x.code==="rate_limited"?"Llegaste al límite de uso. Vuelve a pulsar más tarde y continuará donde quedó.":"Se detuvo. Pulsa de nuevo para continuar donde quedó.";
+  eps.forEach(e=>{if(!e.paquete)e.estado="En espera"});AG.forEach(a=>desk(a[1],false,"Libre"));draw()}
+ busy=false;$("go").disabled=false;$("stop").hidden=true;
+};
+</script></body></html>
