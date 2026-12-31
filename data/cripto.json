@@ -51,11 +51,16 @@
   "futuros": {
    "estado": "descansando",
    "tarea": "",
-   "ultimo_resultado": "[DEMO] COMPRA 10 MBT límite 47,800.00 · stop 47,500.00 · objetivo 53,000.00 · riesgo $300 · R:R 17.3",
-   "actualizado": "2026-12-31T07:33:31Z"
+   "ultimo_resultado": "[DEMO] COMPRA 10 MET límite 1,530.00 · stop 1,515.00 · objetivo 1,700.00 · riesgo $15 · R:R 11.3",
+   "actualizado": "2026-12-31T07:33:33Z"
   }
  },
  "actividad": [
+  {
+   "agente": "futuros",
+   "texto": "[DEMO] COMPRA 10 MET límite 1,530.00 · stop 1,515.00 · objetivo 1,700.00 · riesgo $15 · R:R 11.3",
+   "ts": "2026-12-31T07:33:33Z"
+  },
   {
    "agente": "futuros",
    "texto": "[DEMO] COMPRA 10 MBT límite 47,800.00 · stop 47,500.00 · objetivo 53,000.00 · riesgo $300 · R:R 17.3",
@@ -800,11 +805,6 @@
    "agente": "futuros",
    "texto": "Mercado de futuros CME cerrado (fin de semana). No se envían órdenes.",
    "ts": "2026-12-27T06:48:26Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
-   "ts": "2026-12-27T06:48:24Z"
   }
  ],
  "briefs": [
@@ -2623,6 +2623,6 @@
  ],
  "futuros_enviados": {
   "BTC": "2026-12-31",
-  "ETH": "2026-12-25"
+  "ETH": "2026-12-31"
  }
 }
