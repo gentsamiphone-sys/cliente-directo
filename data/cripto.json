@@ -1,10 +1,10 @@
 {
  "agentes": {
   "cio": {
-   "estado": "trabajando",
-   "tarea": "Escribiendo el brief cripto…",
-   "actualizado": "2027-01-01T07:46:34Z",
-   "ultimo_resultado": "Brief publicado: Entorno macro de aversión al riesgo y salida neta de capital, con BTC y ETH bajo presión bajista sin confluencias suficientes para operar"
+   "estado": "descansando",
+   "tarea": "",
+   "actualizado": "2027-01-01T07:47:07Z",
+   "ultimo_resultado": "Brief publicado: Extremo miedo y soporte estructural en mínimos de la semana impulsan un sesgo alcista para BTC y ETH"
   },
   "liquidez": {
    "estado": "descansando",
@@ -56,6 +56,11 @@
   }
  },
  "actividad": [
+  {
+   "agente": "cio",
+   "texto": "Brief publicado: Extremo miedo y soporte estructural en mínimos de la semana impulsan un sesgo alcista para BTC y ETH",
+   "ts": "2027-01-01T07:47:07Z"
+  },
   {
    "agente": "cio",
    "texto": "Escribiendo el brief cripto…",
@@ -800,14 +805,47 @@
    "agente": "ejecucion",
    "texto": "BTC: SIN ENTRADA · el bot solo compra, no se opera.",
    "ts": "2026-12-28T07:39:11Z"
-  },
-  {
-   "agente": "ejecucion",
-   "texto": "La billetera del bot tiene muy poco SOL (0.0007) para comisiones. Agrega ~0.02 SOL.",
-   "ts": "2026-12-28T07:39:10Z"
   }
  ],
  "briefs": [
+  {
+   "turno": "Noche (Asia)",
+   "ts": "2027-01-01T07:47:07Z",
+   "texto": "**BRIEF CRIPTO · NOCHE (ASIA)**\n\n1. **Sesgo**\n- BTC: Alcista — Extremo miedo y soporte estructural en mínimos de la semana.\n- ETH: Alcista — Desconexión bajista contenida y defensa de la zona de valor.\n\n2. **Liquidez global**\nEl DXY sube a 107.44 (+0.41%), el US10Y salta a 5.2% (+2.85%) y el Nasdaq cae a 27,493.25 (-1.17%) con un VIX en 17.69 (+5.17%). El cóctel macro es restrictivo: tasas altas y fortaleza del dólar frenan la renta variable y presionan a los activos de riesgo.\n\n3. **Flujos**\nLa capitalización total cae un 5.13% en 24h. Las stablecoins retroceden (-0.54 mm en 7d y -2.98 mm en 30d), mostrando salida neta de capital fresco. La dominancia de BTC se sitúa en 54.45% y ETH en 10.72%, reflejando refugio inicial en Bitcoin ante la contracción.\n\n4. **Apalancamiento y sentimiento**\nEl Fear & Greed marca 19 (Extreme Fear), profundizando desde 15 hace una semana. El funding rate en BTC es neutral-bajo (0.0045% cada 8h) y en ETH ligeramente negativo (-0.0001%), evidenciando capitulación de largos apalancados y un escenario propicio para un rebote contrario.\n\n5. **Mapa de liquidez**\n- BTC: Máximo de la semana 51,629.13 / Mínimo de la semana 47,660.60. Máximo del mes 59,564.38 / Mínimo del mes 40,863.93. EMA200 diaria en 66,552.32. Imán más probable: la liquidez superior hacia los 51,600.\n- ETH: Máximo de la semana 1,655.97 / Mínimo de la semana 1,521.95. Máximo del mes 1,668.38 / Mínimo del mes 1,245.52. EMA200 diaria en 2,006.58. Imán más probable: barrida hacia el rango operativo en 1,650.\n\n6. **Plan**\n- BTC:\n  - Dirección: COMPRA\n  - Zona de entrada: 47,800.00\n  - Stop: 47,500.00\n  - TP1 / TP2: 51,600.00 / 54,000.00\n  - R:R al TP2: 20.33\n  - Confluencias: 4/5\n- ETH:\n  - Dirección: COMPRA\n  - Zona de entrada: 1,530.00\n  - Stop: 1,515.00\n  - TP1 / TP2: 1,655.00 / 1,750.00\n  - R:R al TP2: 9.77\n  - Confluencias: 4/5\n\n7. **Historia**\nHistóricamente, esta semana ha sido alcista para BTC en 7 de los últimos 8 años (promedio +4.48%) y para ETH en 6 de 8 años (+11.13%). \nSesgo histórico: alcista para BTC y neutral para ETH.\n\n8. **Riesgo**\nRégimen de volatilidad alta en BTC y normal en ETH. Regla de tamaño: arriesgar como máximo 1% del capital por idea; en volatilidad alta, la mitad (0.5%).\n\nAnálisis educativo de agentes de IA. No es consejo financiero.",
+   "titular": "Extremo miedo y soporte estructural en mínimos de la semana impulsan un sesgo alcista para BTC y ETH",
+   "sesgo": {
+    "btc": "alcista",
+    "eth": "alcista"
+   },
+   "entradas": [
+    {
+     "activo": "BTC",
+     "direccion": "COMPRA",
+     "zona": "47,800.00",
+     "stop": "47,500.00",
+     "tp1": "51,600.00",
+     "tp2": "54,000.00",
+     "rr": "20.33",
+     "confluencias": "4/5"
+    },
+    {
+     "activo": "ETH",
+     "direccion": "COMPRA",
+     "zona": "1,530.00",
+     "stop": "1,515.00",
+     "tp1": "1,655.00",
+     "tp2": "1,750.00",
+     "rr": "9.77",
+     "confluencias": "4/5"
+    }
+   ],
+   "precios": {
+    "btc": 49285.34,
+    "eth": 1596.61
+   },
+   "fear_greed": 19,
+   "dominancia_btc": 54.45
+  },
   {
    "turno": "Mañana (apertura de EE. UU.)",
    "ts": "2026-12-31T20:27:13Z",
@@ -2289,44 +2327,6 @@
    },
    "fear_greed": 7,
    "dominancia_btc": 54.45
-  },
-  {
-   "turno": "Noche (Asia)",
-   "ts": "2026-12-12T15:13:50Z",
-   "texto": "### 1. **Sesgo**\n- **BTC**: Neutral; rebote técnico de corto plazo impulsado por alivio macroeconómico, pero estrictamente condicionado por la tendencia bajista mensual (-32.59%) y bajo su EMA200 diaria.\n- **ETH**: Neutral; funding negativo genera potencial de rebote por absorción, pero sufre de debilidad relativa persistente con dominancia deprimida en 10.14%.\n\n---\n\n### 2. **Liquidez global**\nAyudan a cripto hoy. El dólar cede (DXY 105.51, -0.15% en 1d), los rendimientos retroceden (US10Y en 4.88%, -0.93%) y el Nasdaq absorbe liquidez al alza (+1.18% a 26,322.50) con un desplome del VIX (-11.36% a 23.25), reduciendo la aversión global al riesgo.\n\n---\n\n### 3. **Flujos**\n- **Stablecoins**: Ligera entrada de liquidez fresca semanal (+1.72 mm en 7d; total 266.2 mm), aunque el balance a 30 días continúa contrayéndose (-6.56 mm).\n- **Dominancia**: BTC en 54.5% frente a ETH en 10.14%. Con una capitalización total creciendo +0.9%, el capital prioriza refugio en BTC antes que rotación especulativa hacia altcoins.\n\n---\n\n### 4. **Apalancamiento y sentimiento**\nEl Fear & Greed marca 7 (\"Extreme Fear\", frente a 8 hace 7 días), señalando pánico extremo y ventas minoristas forzadas. El funding en BTC se mantiene neutral (0.0011%) y en ETH se vuelve negativo (-0.0001%), sugiriendo que los cortos tardíos están sobreexpuestos y atrapados ante cualquier barrido alcista.\n\n---\n\n### 5. **Mapa de liquidez**\n- **BTC**:\n  - Máx/mín de la semana: 51,023.45 / 42,900.93.\n  - Máx/mín del mes: 71,428.53 / 40,863.93.\n  - EMA200 diaria: 70,806.50.\n  - Imán más probable: barrido de liquidez compradora hacia el máx. semanal (51,023.45). Soporte local en mín. de ayer (45,646.02).\n- **ETH**:\n  - Máx/mín de la semana: 1,539.90 / 1,326.58.\n  - Máx/mín del mes: 2,018.65 / 1,245.52.\n  - EMA200 diaria: 2,115.63.\n  - Imán más probable: resistencia y liquidez en el máx. semanal (1,539.90). Soporte clave en mín. de ayer (1,411.85).\n\n---\n\n### 6. **Plan**\n\n#### **BTC**\n- **Dirección**: COMPRA\n- **Zona de entrada**: 45,700.00 (orden límite esperando sobre el mín. de ayer 45,646.02)\n- **Stop**: 44,500.00 (bajo la estructura de liquidez inmediata)\n- **TP1 / TP2**: 48,185.34 (máx. 48h) / 51,023.45 (máx. de la semana)\n- **R:R al TP2**: 4.43\n- **Confluencias**: 4/5. (1) Macro favorable, (2) flujo de stablecoins positivo en 7d, (3) sentimiento en extremo miedo/funding favorable, (4) zona de soporte de rango diario. Estacionalidad neutral no suma.\n\n#### **ETH**\n- **Dirección**: COMPRA\n- **Zona de entrada**: 1,415.00 (orden límite sobre el mín. de ayer 1,411.85)\n- **Stop**: 1,370.00 (invalida estructura previa al mínimo semanal)\n- **TP1 / TP2**: 1,478.01 (máx. 48h) / 1,539.90 (máx. de la semana)\n- **R:R al TP2**: 2.78\n- **Confluencias**: 4/5. (1) Macro favorable, (2) entrada de stablecoins en 7d, (3) funding negativo (-0.0001%) y miedo extremo contrarian, (4) reposición en soporte clave. Estacionalidad neutral no suma.\n\n---\n\n### 7. **Historia**\nEn los últimos 8 años para esta semana, BTC cerró al alza en 3 ocasiones (promedio +0.64%) y 3 de 8 en los 20 días posteriores (+6.19%). Los sábados promedian -0.174% con 56% de sesiones positivas en 72 muestras. Análogos: 2022 (-2.67%), 2018 (-5.02%), 2025 (-5.05%).  \n**Sesgo histórico**: neutral.\n\n---\n\n### 8. **Riesgo**\n- **Régimen de volatilidad**: volatilidad alta en BTC (ATR 8.16%) y ETH (ATR 7.38%).\n- **Regla de tamaño**: arriesgar como máximo 0.5% del capital por idea (la mitad del 1% nominal por régimen de volatilidad alta).\n\nAnálisis educativo de agentes de IA. No es consejo financiero.",
-   "titular": "Rebote técnico condicionado por alivio macroeconómico y pánico extremo",
-   "sesgo": {
-    "btc": "neutral",
-    "eth": "neutral"
-   },
-   "entradas": [
-    {
-     "activo": "BTC",
-     "direccion": "COMPRA",
-     "zona": "45,700.00",
-     "stop": "44,500.00",
-     "tp1": "48,185.34",
-     "tp2": "51,023.45",
-     "rr": "4.43",
-     "confluencias": "4/5"
-    },
-    {
-     "activo": "ETH",
-     "direccion": "COMPRA",
-     "zona": "1,415.00",
-     "stop": "1,370.00",
-     "tp1": "1,478.01",
-     "tp2": "1,539.90",
-     "rr": "2.78",
-     "confluencias": "4/5"
-    }
-   ],
-   "precios": {
-    "btc": 48091.83,
-    "eth": 1473.39
-   },
-   "fear_greed": 7,
-   "dominancia_btc": 54.5
   }
  ],
  "posiciones": [
